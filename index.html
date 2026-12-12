@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171a16">
+<title>BLESCO BUTCHERY | Quality meat & fish</title>
+<style>
+:root{--ink:#20251e;--green:#263b2b;--gold:#d5a64b;--cream:#f7f4ec;--muted:#6b7168}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink)}
+header{background:var(--green);color:white;padding:22px max(6vw,22px);display:flex;justify-content:space-between;align-items:center;gap:18px}
+.brand{font-weight:900;letter-spacing:2px;font-size:1.25rem}.brand span{color:var(--gold)}
+nav a{color:#fff;text-decoration:none;margin-left:22px;font-size:.92rem}
+.hero{background:linear-gradient(110deg,rgba(20,31,22,.94),rgba(20,31,22,.64)),url('') center/cover;min-height:390px;padding:80px max(8vw,24px);color:white;display:flex;align-items:center}
+.hero-inner{max-width:680px}.eyebrow{text-transform:uppercase;letter-spacing:3px;color:var(--gold);font-size:.78rem;font-weight:bold}
+h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.02;margin:16px 0}.hero p{font-size:1.12rem;line-height:1.7;color:#e4e8df;max-width:570px}
+main{max-width:1100px;margin:auto;padding:64px 24px}.section-head{text-align:center;margin-bottom:32px}.section-head h2{font-size:2rem;margin:8px}.section-head p{color:var(--muted)}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.product{background:#fff;border:1px solid #e6e1d6;border-radius:12px;padding:24px;box-shadow:0 8px 24px #1a21140a}
+.product .tag{color:#8a6829;font-size:.72rem;letter-spacing:1.5px;text-transform:uppercase;font-weight:bold}
+.product h3{margin:12px 0 8px;font-size:1.25rem}.product p{color:var(--muted);line-height:1.5;min-height:44px}
+.price{font-size:1.35rem;font-weight:800;color:var(--green)}.unit{font-size:.82rem;color:var(--muted);font-weight:normal}
+.note{margin-top:28px;background:#eee9dc;padding:18px;border-radius:10px;color:#555d51;text-align:center;font-size:.9rem}
+.about{background:#eae6da;border-radius:16px;padding:34px;margin-top:54px;display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}
+.about h2{font-size:1.8rem;margin-top:0}.about p{line-height:1.7;color:#555d51}
+footer{background:#171a16;color:#dce1d8;text-align:center;padding:28px 20px;font-size:.88rem}
+@media(max-width:620px){header{align-items:flex-start;flex-direction:column}nav a{margin:0 16px 0 0}.hero{min-height:340px;padding-top:60px;padding-bottom:60px}.about{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="brand">BLESCO <span>BUTCHERY</span></div><nav><a href="#products">Products</a><a href="#about">About</a></nav></header>
+<section class="hero"><div class="hero-inner"><div class="eyebrow">Fresh choices. Quality you can trust.</div><h1>Good food starts with quality.</h1><p>Welcome to BLESCO BUTCHERY. Explore our selection of meat and fish, with clear pricing and a straightforward way to find what you need.</p></div></section>
+<main>
+<section id="products"><div class="section-head"><div class="eyebrow">Our selection</div><h2>Products & prices</h2><p>Prices shown in Zambian Kwacha (K).</p></div>
+<div class="products">
+<article class="product"><div class="tag">Fish</div><h3>Mpande Fish</h3><p>Available in package quantities.</p><div class="price">K69 <span class="unit">/ package</span></div></article>
+<article class="product"><div class="tag">Fish</div><h3>Tomso Fish</h3><p>Available in package quantities.</p><div class="price">K69 <span class="unit">/ package</span></div></article>
+<article class="product"><div class="tag">Fish</div><h3>Mixed Cuts</h3><p>Mixed-cut selection.</p><div class="price">K97</div></article>
+</div>
+<div class="note">For current availability and order details, please contact BLESCO BUTCHERY directly.</div>
+</section>
+<section class="about" id="about"><div><div class="eyebrow">About BLESCO</div><h2>Quality for your table.</h2></div><p>BLESCO BUTCHERY brings meat and fish products together in one convenient place. Our product list and prices can be updated as the selection changes.</p></section>
+</main>
+<footer>© <span id="year"></span> BLESCO BUTCHERY. All rights reserved.</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body></html>
